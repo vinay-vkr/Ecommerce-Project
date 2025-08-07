@@ -1,0 +1,4 @@
+INSERT INTO product(name,description,brand,release_date,price,category,available,mileage,quantityleft) VALUES ('Toyota Rav4 SUV','It was the first car that I bought in USA','Toyota Motors', '2024-01-15',4500000.00, 'Cars',true,17.6,5),('Ford Eco Sport','This is the car that has huge safety than any other cars','Ford Motors', '2022-01-26',700000.00, 'Cars',true,18.2,78),
+('Honda Shine','My father uses this honda shine bike since from 2012','Honda', '2024-01-15',80000.00, 'Bikes',true,50.3,55),
+('Toyota Camry','It was the best car I ever had that I bought in USA','Toyota Motors', '2024-04-21',1100000.00, 'Cars',false,36.5,0),
+('Royal Enfield 350 CC','This is the bike my brother uses','Royal Enfield', '2023-06-15',300000.00, 'Bikes',true,45.6,7);
